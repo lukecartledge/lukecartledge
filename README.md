@@ -10,7 +10,7 @@ I'm a Senior Engineer with On AG, working on Purchase, Discounting and core ECom
 # 📊 GitHub Stats:
 ![](https://stats.lukecartledge.com/api?username=lukecartledge&theme=gotham&hide_border=false&count_private=true)<br/>
 ![](https://stats.lukecartledge.com/api/streak?username=lukecartledge&theme=gotham&hide_border=false&_cb=1)<br/>
-![](https://stats.lukecartledge.com/api/top-langs/?username=lukecartledge&theme=gotham&hide_border=false&count_private=true&layout=compact)
+![](https://stats.lukecartledge.com/api/top-langs/?username=lukecartledge&theme=gotham&hide_border=false&layout=compact&langs_count=6)
 
 ### 📌 Pinned Repos:
 [![](https://stats.lukecartledge.com/api/pin?username=lukecartledge&repo=github-readme-stats-worker&theme=gotham&hide_border=false)](https://github.com/lukecartledge/github-readme-stats-worker)
