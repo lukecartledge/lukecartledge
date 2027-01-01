@@ -16,6 +16,4 @@ I'm a Senior Engineer with On AG, working on Purchase, Discounting and core ECom
 [![](https://stats.lukecartledge.com/api/pin?username=lukecartledge&repo=github-readme-stats-worker&theme=gotham&hide_border=false)](https://github.com/lukecartledge/github-readme-stats-worker)
 
 ---
-[![](https://visitcount.itsvg.in/api?id=lukecartledge&icon=0&color=2)](https://visitcount.itsvg.in)
-
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
