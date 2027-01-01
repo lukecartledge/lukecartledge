@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm a Senior Engineer with On AG, working on Purchase, Discounting and core ECom systems.
+I'm a Senior Engineer at On, building the back end of our ecommerce: promotions, payments and Shopify apps. I also build AI tooling, and take photographs when I'm away from the keyboard.
 
 
 ## 🌐 Socials:
